@@ -8,54 +8,19 @@
       <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
     </linearGradient>
   </defs>
-  
-  <!-- Animated Background -->
   <rect width="800" height="200" fill="url(#grad1)" />
-  
-  <!-- Floating Particles -->
   <circle cx="100" cy="50" r="3" fill="#ffffff" opacity="0.7">
-    <animateTransform
-      attributeName="transform"
-      type="translate"
-      values="0,0; 20,-10; 0,0"
-      dur="4s"
-      repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 20,-10; 0,0" dur="4s" repeatCount="indefinite"/>
   </circle>
-  
   <circle cx="700" cy="150" r="2" fill="#ffffff" opacity="0.5">
-    <animateTransform
-      attributeName="transform"
-      type="translate"
-      values="0,0; -15,15; 0,0"
-      dur="3s"
-      repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; -15,15; 0,0" dur="3s" repeatCount="indefinite"/>
   </circle>
-  
   <circle cx="600" cy="40" r="4" fill="#ffffff" opacity="0.6">
-    <animateTransform
-      attributeName="transform"
-      type="translate"
-      values="0,0; -25,5; 0,0"
-      dur="5s"
-      repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0; -25,5; 0,0" dur="5s" repeatCount="indefinite"/>
   </circle>
-  
-  <!-- Main Text -->
-  <text x="400" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">
-    OMZEE
-  </text>
-  
-  <!-- Subtitle -->
-  <text x="400" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.9">
-    AI & Full Stack Developer
-  </text>
-  
-  <!-- Tagline -->
-  <text x="400" y="160" text-anchor="middle" font-family="monospace" font-size="16" fill="#ffffff" opacity="0.8">
-    Building digital experiences...
-  </text>
-  
-  <!-- Animated Cursor -->
+  <text x="400" y="90" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">OMZEE</text>
+  <text x="400" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#ffffff" opacity="0.9">AI & Full Stack Developer</text>
+  <text x="400" y="160" text-anchor="middle" font-family="monospace" font-size="16" fill="#ffffff" opacity="0.8">Building digital experiences...</text>
   <rect x="520" y="145" width="2" height="20" fill="#ffffff">
     <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
@@ -64,8 +29,6 @@
 ---
 
 ## 🚀 **Tech Stack**
-
-<div align="center">
 
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=00ADD8)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=3776AB)
@@ -80,11 +43,7 @@
 ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)
 ![ChatGPT](https://img.shields.io/badge/-ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white&labelColor=10A37F)
 
-</div>
-
 ---
-
-<div align="center">
 
 ### *One of the greatest portfolios you might have seen*
 
@@ -92,11 +51,7 @@
   <img src="https://img.shields.io/badge/-omzee.codes-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=FF6B6B" alt="Website"/>
 </a>
 
-</div>
-
 ---
-
-<div align="center">
 
 ### ⚡ **"Code is poetry in motion"** ⚡
 
@@ -108,14 +63,9 @@
       <stop offset="100%" style="stop-color:#f093fb;stop-opacity:1" />
     </linearGradient>
   </defs>
-  
   <path d="M0,50 Q100,30 200,50 T400,50" stroke="url(#wave-gradient)" stroke-width="3" fill="none">
-    <animate attributeName="d" 
-             values="M0,50 Q100,30 200,50 T400,50;M0,50 Q100,70 200,50 T400,50;M0,50 Q100,30 200,50 T400,50" 
-             dur="3s" 
-             repeatCount="indefinite"/>
+    <animate attributeName="d" values="M0,50 Q100,30 200,50 T400,50;M0,50 Q100,70 200,50 T400,50;M0,50 Q100,30 200,50 T400,50" dur="3s" repeatCount="indefinite"/>
   </path>
-  
   <circle cx="50" cy="50" r="4" fill="url(#wave-gradient)">
     <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
   </circle>
@@ -123,6 +73,16 @@
 
 ---
 
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png" width="50" height="50"/> <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png" width="50" height="50"/>
+<table align="center" border="0" cellspacing="0" cellpadding="0"><tr>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/151.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/6.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/9.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/144.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/57.png" width="50" height="50"/></td>
+<td><img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png" width="50" height="50"/></td>
+</tr></table>
 
 </div>
